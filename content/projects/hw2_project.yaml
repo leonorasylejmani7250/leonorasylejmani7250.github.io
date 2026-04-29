@@ -1,0 +1,30 @@
+title: "SQL and Docker Project"
+
+short_summary: >
+  Used Docker, SQL, and Adminer to query relational databases and perform
+  analysis across multiple connected tables.
+
+tech_stack:
+  - SQL
+  - Docker
+  - Adminer
+  - GitHub
+
+problem_statement: >
+  The goal of this project was to build a reproducible database environment
+  and analyze relational data using SQL queries.
+
+approach: >
+  I used Docker Compose to run a local database environment, connected through
+  Adminer, and wrote SQL queries involving joins, grouping, filtering,
+  and aggregations to answer analytical questions.
+
+results_impact: >
+  This project improved my understanding of SQL, relational databases,
+  Docker workflows, and reproducible project organization.
+
+repo_url: "https://github.com/leonorasylejmani7250/cmse492-hw02-sylejman"
+
+notebook_url: "https://github.com/leonorasylejmani7250/cmse492-hw02-sylejman"
+
+image_path: "img/homework2.png"

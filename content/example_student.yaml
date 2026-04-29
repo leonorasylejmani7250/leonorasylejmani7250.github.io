@@ -7,13 +7,18 @@
 # ============================================================
 
 name: "Leonora Sylejmani"
+major: "Data Science"
+year: "Senior"
 tagline: "Aspiring Data Scientist"
 
 about: |
 
-  I'm a Senior studying Data Science with a dfocus on computational data analysis and statisical modeling.
-  Through my course work and projects, I have developed strong skills in Python, data visualization and machine 
-  learning.  
+  I am a Computational Data Science student interested in data visualization,
+  machine learning, and using data to solve real-world problems. My experience
+  includes Python, SQL, AWS, Docker, and data storytelling projects. I am passionate
+  about learning new tools and techniques to analyze data and communicate insights effectively. 
+  I am excited to share my projects and growth as a data scientist through this portfolio 
+
 
 
 # Contact information — remove any fields you prefer not to share

@@ -1,0 +1,30 @@
+title: "Data Analysis Project"
+
+short_summary: >
+  Cleaned, analyzed, and visualized datasets using Python while building
+  reproducible workflows and documenting project steps through GitHub.
+
+tech_stack:
+  - Python
+  - Pandas
+  - Matplotlib
+  - Tabulate
+  - Git
+
+problem_statement: >
+  The goal of this project was to practice building reproducible data workflows
+  and performing meaningful analysis on datasets.
+
+approach: >
+  I cleaned the dataset, performed analysis, created visualizations,
+  and organized the project so others could easily reproduce the results.
+
+results_impact: >
+  This project strengthened my skills in Python, data analysis,
+  documentation, and reproducibility.
+
+repo_url: "https://github.com/leonorasylejmani7250/cmse492-hw01-leonorasylejmani7250"
+
+notebook_url: "https://github.com/leonorasylejmani7250/cmse492-hw01-leonorasylejmani7250"
+
+image_path: "img/homework1.png"
